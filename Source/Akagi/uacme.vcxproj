@@ -182,9 +182,20 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="..\Shared\strtoul.c" />
+    <ClCompile Include="..\shared\_strcat.c" />
+    <ClCompile Include="..\shared\_strcmp.c" />
+    <ClCompile Include="..\shared\_strcmpi.c" />
+    <ClCompile Include="..\shared\_strcpy.c" />
+    <ClCompile Include="..\shared\_strend.c" />
+    <ClCompile Include="..\shared\_strlen.c" />
+    <ClCompile Include="..\shared\_strncmp.c" />
+    <ClCompile Include="..\shared\_strncmpi.c" />
+    <ClCompile Include="..\shared\_strncpy.c" />
     <ClCompile Include="carberp.c" />
     <ClCompile Include="cmdline.c" />
     <ClCompile Include="gootkit.c" />
+    <ClCompile Include="hybrids.c" />
     <ClCompile Include="inject.c" />
     <ClCompile Include="main.c" />
     <ClCompile Include="pitou.c" />
@@ -192,6 +203,9 @@
     <ClCompile Include="sup.c" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="..\shared\minirtl.h" />
+    <ClInclude Include="..\shared\ntos.h" />
+    <ClInclude Include="..\shared\rtltypes.h" />
     <ClInclude Include="apphelp.h" />
     <ClInclude Include="carberp.h" />
     <ClInclude Include="cmdline.h" />
@@ -199,8 +213,8 @@
     <ClInclude Include="dll64.h" />
     <ClInclude Include="global.h" />
     <ClInclude Include="gootkit.h" />
+    <ClInclude Include="hybrids.h" />
     <ClInclude Include="inject.h" />
-    <ClInclude Include="ntos.h" />
     <ClInclude Include="pitou.h" />
     <ClInclude Include="resource.h" />
     <ClInclude Include="simda.h" />
