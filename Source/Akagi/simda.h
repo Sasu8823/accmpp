@@ -4,9 +4,9 @@
 *
 *  TITLE:       SIMDA.H
 *
-*  VERSION:     1.50
+*  VERSION:     1.60
 *
-*  DATE:        05 Apr 2015
+*  DATE:        20 Apr 2015
 *
 *  Prototypes and definitions for Simda method.
 *
@@ -18,7 +18,7 @@
 *******************************************************************************/
 
 #define T_UACKEY					L"MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\policies\\system"
-#define T_SSDL_ALL_FOR_EVERYONE		L"D:(A;;GA;;;WD)"
+#define T_SDDL_ALL_FOR_EVERYONE		L"D:(A;;GA;;;WD)"
 
 BOOL ucmSimdaTurnOffUac(
 	VOID
