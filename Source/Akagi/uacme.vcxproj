@@ -262,15 +262,6 @@
     <ClInclude Include="hybrids.h" />
     <ClInclude Include="makecab.h" />
     <ClInclude Include="manifest.h" />
-    <ClInclude Include="modules\fubuki32.h" />
-    <ClInclude Include="modules\fubuki64.h" />
-    <ClInclude Include="modules\hibiki32.h" />
-    <ClInclude Include="modules\hibiki64.h" />
-    <ClInclude Include="modules\Ikazuchi32.h" />
-    <ClInclude Include="modules\Ikazuchi64.h" />
-    <ClInclude Include="modules\inazuma32.h" />
-    <ClInclude Include="modules\kongou32.h" />
-    <ClInclude Include="modules\kongou64.h" />
     <ClInclude Include="pitou.h" />
     <ClInclude Include="resource.h" />
     <ClInclude Include="simda.h" />
