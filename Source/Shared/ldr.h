@@ -1,12 +1,12 @@
 /*******************************************************************************
 *
-*  (C) COPYRIGHT AUTHORS, 2015
+*  (C) COPYRIGHT AUTHORS, 2015 - 2017
 *
 *  TITLE:       LDR.H
 *
-*  VERSION:     1.32
+*  VERSION:     2.72
 *
-*  DATE:        12 Nov 2015
+*  DATE:        26 May 2017
 *
 *  Common header file for PE loader unit.
 *
@@ -20,9 +20,9 @@
 #pragma once
 
 LPVOID PELoaderLoadImage(
-	_In_ LPVOID Buffer,
-	_Out_opt_ PDWORD SizeOfImage);
+    _In_ LPVOID Buffer,
+    _Out_opt_ PDWORD SizeOfImage);
 
 LPVOID PELoaderGetProcAddress(
-    _In_ LPVOID ImageBase, 
+    _In_ LPVOID ImageBase,
     _In_ PCHAR RoutineName);
