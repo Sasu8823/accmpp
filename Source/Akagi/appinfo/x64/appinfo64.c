@@ -348,5 +348,5 @@ static const MIDL_STUB_DESC LaunchAdminProcess_StubDesc =
 #pragma warning(pop)
 #endif
 #else
-#pragma warning(disable: 4206)
+#pragma warning(disable:4206)
 #endif /* defined(_M_AMD64)*/
